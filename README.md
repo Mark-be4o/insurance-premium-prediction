@@ -56,7 +56,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-The notebook was run on Google Colab and writes outputs to `/content`; change those paths when running locally. Downloading the data with `kagglehub` may require Kaggle credentials.
+The notebook was run on Google Colab and writes outputs to local `models/`, `reports/` and `figures/` folders; the Google Drive copy is optional and runs only on Colab. Downloading the data with `kagglehub` may require Kaggle credentials.
 
 ## Next steps
 
