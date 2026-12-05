@@ -64,6 +64,10 @@ The notebook was run on Google Colab and writes outputs to `/content`; change th
 - Try a log-transformed target, cross-validation and tuned gradient boosting.
 - Model the heavy right tail of premiums separately.
 
+## License
+
+MIT, see [LICENSE](LICENSE).
+
 ## Author
 
 Mark Ayman · [GitHub](https://github.com/Mark-be4o)
